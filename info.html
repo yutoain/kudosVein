@@ -15,18 +15,21 @@
 
   <nav class="nav scrolled" id="nav">
     <a href="index.html" class="nav__logo">KUDOS VEIN</a>
-    <button class="nav__toggle" id="navToggle" aria-label="menu"><span></span><span></span></button>
-    <ul class="nav__links" id="navLinks">
-      <li><a href="live.html">LIVE</a></li>
-      <li><a href="info.html" class="is-active">INFO</a></li>
-      <li><a href="biography.html">BIOGRAPHY</a></li>
-      <li><a href="movie.html">MOVIE</a></li>
-      <li><a href="music.html">MUSIC</a></li>
-      <li><a href="goods.html">GOODS</a></li>
-      <li><a href="radio.html">RADIO</a></li>
-      <li><a href="contact.html">CONTACT</a></li>
-    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="menu" aria-expanded="false"><span></span><span></span></button>
   </nav>
+
+  <div class="nav-overlay" id="navOverlay" aria-hidden="true">
+    <ul class="nav-overlay__links">
+      <li><a href="live.html"><span class="nav-overlay__en">LIVE</span><span class="nav-overlay__ja">ライブ情報</span></a></li>
+      <li><a href="info.html" class="is-active"><span class="nav-overlay__en">INFO</span><span class="nav-overlay__ja">お知らせ</span></a></li>
+      <li><a href="biography.html"><span class="nav-overlay__en">BIOGRAPHY</span><span class="nav-overlay__ja">バイオグラフィー</span></a></li>
+      <li><a href="movie.html"><span class="nav-overlay__en">MOVIE</span><span class="nav-overlay__ja">映像</span></a></li>
+      <li><a href="music.html"><span class="nav-overlay__en">MUSIC</span><span class="nav-overlay__ja">音源</span></a></li>
+      <li><a href="goods.html"><span class="nav-overlay__en">GOODS</span><span class="nav-overlay__ja">グッズ</span></a></li>
+      <li><a href="radio.html"><span class="nav-overlay__en">RADIO</span><span class="nav-overlay__ja">ラジオ</span></a></li>
+      <li><a href="contact.html"><span class="nav-overlay__en">CONTACT</span><span class="nav-overlay__ja">お問い合わせ</span></a></li>
+    </ul>
+  </div>
 
   <main class="subpage">
     <div class="subpage__header">
