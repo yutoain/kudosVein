@@ -13,29 +13,30 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="page-top">
 
-  <!-- Grain Overlay -->
   <div class="grain" aria-hidden="true"></div>
 
   <!-- Navigation -->
   <nav class="nav" id="nav">
-    <a href="#top" class="nav__logo">KUDOS VEIN</a>
+    <a href="index.html" class="nav__logo">KUDOS VEIN</a>
     <button class="nav__toggle" id="navToggle" aria-label="menu">
       <span></span><span></span>
     </button>
     <ul class="nav__links" id="navLinks">
-      <li><a href="#about">ABOUT</a></li>
-      <li><a href="#music">MUSIC</a></li>
-      <li><a href="#video">VIDEO</a></li>
-      <li><a href="#live">LIVE</a></li>
-      <li><a href="#members">MEMBERS</a></li>
-      <li><a href="#contact">CONTACT</a></li>
+      <li><a href="live.html">LIVE</a></li>
+      <li><a href="info.html">INFO</a></li>
+      <li><a href="biography.html">BIOGRAPHY</a></li>
+      <li><a href="movie.html">MOVIE</a></li>
+      <li><a href="music.html">MUSIC</a></li>
+      <li><a href="goods.html">GOODS</a></li>
+      <li><a href="radio.html">RADIO</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
     </ul>
   </nav>
 
   <!-- Hero -->
-  <section class="hero" id="top">
+  <section class="hero">
     <div class="hero__bg">
       <div class="hero__gradient"></div>
     </div>
@@ -47,211 +48,68 @@
       </h1>
       <p class="hero__tagline reveal">ジャンルではなく、空気感で鳴らす。</p>
     </div>
-    <a href="#about" class="hero__scroll" aria-label="scroll down">
-      <span></span>
-    </a>
+    <a href="#menu" class="hero__scroll" aria-label="scroll down"><span></span></a>
   </section>
 
-  <!-- About -->
-  <section class="about section" id="about">
+  <!-- Page Menu Grid -->
+  <section class="page-menu" id="menu">
     <div class="container">
-      <div class="about__inner">
-        <div class="about__label section-label reveal">— ABOUT</div>
-        <div class="about__text">
-          <p class="about__lead reveal">
-            Tokyo Underground Alternative.
-          </p>
-          <p class="about__body reveal">
-            Kudos Veinは、ロックの衝動、ヒップホップのビート、<br>
-            ジャズの余白、R&Bの色気を飲み込み再構築する東京発4人組。<br>
-            夜に沈む都市、熱狂、空虚、衝動——<br>
-            そんな感情をサウンドに変え、現代の孤独を鳴らす。
-          </p>
-          <p class="about__formed reveal">Formed 2024, Tokyo</p>
-        </div>
-        <div class="about__line reveal"></div>
+      <div class="page-menu__grid">
+        <a href="live.html" class="page-menu__item reveal">
+          <span class="page-menu__en">LIVE</span>
+          <span class="page-menu__ja">ライブ情報</span>
+        </a>
+        <a href="info.html" class="page-menu__item reveal">
+          <span class="page-menu__en">INFO</span>
+          <span class="page-menu__ja">お知らせ</span>
+        </a>
+        <a href="biography.html" class="page-menu__item reveal">
+          <span class="page-menu__en">BIOGRAPHY</span>
+          <span class="page-menu__ja">バイオグラフィー</span>
+        </a>
+        <a href="movie.html" class="page-menu__item reveal">
+          <span class="page-menu__en">MOVIE</span>
+          <span class="page-menu__ja">映像</span>
+        </a>
+        <a href="music.html" class="page-menu__item reveal">
+          <span class="page-menu__en">MUSIC</span>
+          <span class="page-menu__ja">音源</span>
+        </a>
+        <a href="goods.html" class="page-menu__item reveal">
+          <span class="page-menu__en">GOODS</span>
+          <span class="page-menu__ja">グッズ</span>
+        </a>
+        <a href="radio.html" class="page-menu__item reveal">
+          <span class="page-menu__en">RADIO</span>
+          <span class="page-menu__ja">ラジオ</span>
+        </a>
+        <a href="contact.html" class="page-menu__item reveal">
+          <span class="page-menu__en">CONTACT</span>
+          <span class="page-menu__ja">お問い合わせ</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- Music -->
-  <section class="music section" id="music">
+  <!-- SNS Bar -->
+  <div class="sns-bar reveal">
     <div class="container">
-      <h2 class="section-title reveal">MUSIC</h2>
-      <div class="tracklist reveal">
-        <div class="track">
-          <span class="track__num">01</span>
-          <span class="track__title">THRONE</span>
-          <div class="track__links">
-            <a href="#" class="track__link" aria-label="Spotify">SP</a>
-            <a href="#" class="track__link" aria-label="Apple Music">AM</a>
-          </div>
-        </div>
-        <div class="track">
-          <span class="track__num">02</span>
-          <span class="track__title">Lonely night</span>
-          <div class="track__links">
-            <a href="#" class="track__link" aria-label="Spotify">SP</a>
-            <a href="#" class="track__link" aria-label="Apple Music">AM</a>
-          </div>
-        </div>
-        <div class="track">
-          <span class="track__num">03</span>
-          <span class="track__title">grapes</span>
-          <div class="track__links">
-            <a href="#" class="track__link" aria-label="Spotify">SP</a>
-            <a href="#" class="track__link" aria-label="Apple Music">AM</a>
-          </div>
-        </div>
-        <div class="track">
-          <span class="track__num">04</span>
-          <span class="track__title">dopamine</span>
-          <div class="track__links">
-            <a href="#" class="track__link" aria-label="Spotify">SP</a>
-            <a href="#" class="track__link" aria-label="Apple Music">AM</a>
-          </div>
-        </div>
-        <div class="track">
-          <span class="track__num">05</span>
-          <span class="track__title">極落浄土</span>
-          <div class="track__links">
-            <a href="#" class="track__link" aria-label="Spotify">SP</a>
-            <a href="#" class="track__link" aria-label="Apple Music">AM</a>
-          </div>
-        </div>
-      </div>
-      <div class="music__cta reveal">
-        <a href="#" class="btn btn--outline">ALL PLATFORMS →</a>
+      <div class="sns-bar__inner">
+        <a href="https://www.instagram.com/kudosvein/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://x.com/kudosvein_jp" target="_blank" rel="noopener" aria-label="X">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@kudos_vein" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/channel/UCyfXnK7a7cmyNF16DAAc8rA" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+        </a>
       </div>
     </div>
-  </section>
-
-  <!-- Video -->
-  <section class="video-section section" id="video">
-    <div class="container">
-      <h2 class="section-title reveal">VIDEO</h2>
-      <div class="video-grid reveal">
-        <div class="video-item">
-          <a class="video-item__thumb video-item__thumb--link" href="https://www.youtube.com/watch?v=0VJrkeLp12Y" target="_blank" rel="noopener" aria-label="dopamine — YouTube">
-            <img src="https://i.ytimg.com/vi/0VJrkeLp12Y/maxresdefault.jpg" alt="dopamine" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/0VJrkeLp12Y/hqdefault.jpg'">
-            <div class="video-item__play"><span>▶</span></div>
-          </a>
-          <p class="video-item__title">dopamine</p>
-        </div>
-        <div class="video-item">
-          <div class="video-item__thumb">
-            <div class="video-item__placeholder">
-              <span>▶</span>
-            </div>
-          </div>
-          <p class="video-item__title">Live Session</p>
-        </div>
-        <div class="video-item">
-          <div class="video-item__thumb">
-            <div class="video-item__placeholder">
-              <span>▶</span>
-            </div>
-          </div>
-          <p class="video-item__title">極落浄土 — Live Footage</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Live -->
-  <section class="live section" id="live">
-    <div class="container">
-      <h2 class="section-title reveal">LIVE</h2>
-      <div class="live-list reveal">
-        <div class="live-item live-item--empty">
-          <p>Coming soon — ライブ情報は随時更新します。</p>
-        </div>
-        <!-- Example entry (uncomment when live dates are confirmed)
-        <div class="live-item">
-          <span class="live-item__date">2025.XX.XX</span>
-          <div class="live-item__info">
-            <span class="live-item__venue">会場名, 東京</span>
-            <span class="live-item__event">イベント名</span>
-          </div>
-          <a href="#" class="live-item__ticket btn btn--sm">TICKET</a>
-        </div>
-        -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Members -->
-  <section class="members section" id="members">
-    <div class="container">
-      <h2 class="section-title reveal">MEMBERS</h2>
-      <div class="members-grid">
-        <div class="member reveal">
-          <div class="member__photo">
-            <img src="assets/masafumi.jpg" alt="Masafumi">
-          </div>
-          <h3 class="member__name">Masafumi</h3>
-          <p class="member__role">Vocal / Guitar / Songwriting</p>
-        </div>
-        <div class="member reveal">
-          <div class="member__photo">
-            <img src="assets/yuto.jpg" alt="Yuto">
-          </div>
-          <h3 class="member__name">Yuto</h3>
-          <p class="member__role">Vocal / Keyboard</p>
-        </div>
-        <div class="member reveal">
-          <div class="member__photo">
-            <img src="assets/ren.jpg" alt="Ren">
-          </div>
-          <h3 class="member__name">Ren</h3>
-          <p class="member__role">Bass</p>
-        </div>
-        <div class="member reveal">
-          <div class="member__photo">
-            <img src="assets/taichi.jpg" alt="Taichi">
-          </div>
-          <h3 class="member__name">Taichi</h3>
-          <p class="member__role">Drums</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact / SNS -->
-  <section class="contact section" id="contact">
-    <div class="container">
-      <h2 class="section-title reveal">CONTACT</h2>
-      <div class="contact__inner reveal">
-        <p class="contact__text">
-          ライブオファー・取材・その他お問い合わせは<br>
-          以下のSNSまたはメールにてご連絡ください。
-        </p>
-        <div class="sns-links">
-          <a href="https://www.instagram.com/kudosvein/" target="_blank" rel="noopener" class="sns-link" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-            <span>Instagram</span>
-          </a>
-          <a href="https://x.com/kudosvein_jp" target="_blank" rel="noopener" class="sns-link" aria-label="X (Twitter)">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            <span>X / Twitter</span>
-          </a>
-          <a href="https://www.tiktok.com/@kudos_vein" target="_blank" rel="noopener" class="sns-link" aria-label="TikTok">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>
-            <span>TikTok</span>
-          </a>
-          <a href="https://www.youtube.com/channel/UCyfXnK7a7cmyNF16DAAc8rA" target="_blank" rel="noopener" class="sns-link" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
-            <span>YouTube</span>
-          </a>
-          <a href="#" class="sns-link" aria-label="Spotify">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 13.5c2.5-1 5.5-.5 7 1M7.5 10.5c3-1.5 6.5-1 9 1M8.5 7.5c3-1 6.5-.5 8.5 1.5" stroke-linecap="round"/></svg>
-            <span>Spotify</span>
-          </a>
-        </div>
-        <a href="mailto:contact@kudosvein.com" class="contact__mail reveal">contact@kudosvein.com</a>
-      </div>
-    </div>
-  </section>
+  </div>
 
   <!-- Footer -->
   <footer class="footer">

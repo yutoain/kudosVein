@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kudos Vein — Movie">
+  <title>MOVIE | Kudos Vein</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav scrolled" id="nav">
+    <a href="index.html" class="nav__logo">KUDOS VEIN</a>
+    <button class="nav__toggle" id="navToggle" aria-label="menu"><span></span><span></span></button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="live.html">LIVE</a></li>
+      <li><a href="info.html">INFO</a></li>
+      <li><a href="biography.html">BIOGRAPHY</a></li>
+      <li><a href="movie.html" class="is-active">MOVIE</a></li>
+      <li><a href="music.html">MUSIC</a></li>
+      <li><a href="goods.html">GOODS</a></li>
+      <li><a href="radio.html">RADIO</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <main class="subpage">
+    <div class="subpage__header">
+      <h1 class="subpage__title reveal">MOVIE</h1>
+    </div>
+    <div class="container">
+      <div class="video-grid reveal">
+
+        <div class="video-item">
+          <a class="video-item__thumb video-item__thumb--link" href="https://www.youtube.com/watch?v=0VJrkeLp12Y" target="_blank" rel="noopener" aria-label="dopamine">
+            <img src="https://i.ytimg.com/vi/0VJrkeLp12Y/maxresdefault.jpg" alt="dopamine" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/0VJrkeLp12Y/hqdefault.jpg'">
+            <div class="video-item__play"><span>▶</span></div>
+          </a>
+          <p class="video-item__title">dopamine</p>
+        </div>
+
+        <div class="video-item">
+          <div class="video-item__thumb">
+            <div class="video-item__placeholder"><span>▶</span></div>
+          </div>
+          <p class="video-item__title">Coming soon</p>
+        </div>
+
+        <div class="video-item">
+          <div class="video-item__thumb">
+            <div class="video-item__placeholder"><span>▶</span></div>
+          </div>
+          <p class="video-item__title">Coming soon</p>
+        </div>
+
+      </div>
+
+      <div class="movie__yt-link reveal">
+        <a href="https://www.youtube.com/channel/UCyfXnK7a7cmyNF16DAAc8rA" target="_blank" rel="noopener" class="btn btn--outline">YouTube チャンネルを見る →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__logo">KUDOS VEIN</p>
+      <p class="footer__copy">© 2024 Kudos Vein. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
